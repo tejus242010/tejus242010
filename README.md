@@ -20,7 +20,7 @@
 name: Teju S
 role: Software Developer
 working_on: Learning Management System
-learning: Django
+learning: Django and AI
 reach_me: tejus2389@gmail.com
 ```
 
